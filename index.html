@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дневник Мурлыкина — кошачий словарь</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="logo">🐱 Дневник Мурлыкина</h1>
+            <nav class="nav">
+                <a href="#dict">Словарик</a>
+                <a href="#add">Добавить слово</a>
+                <a href="#about">О котике</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-bg"></div>
+            <div class="container">
+                <img class="avatar" src="assets/banner.png" alt="Котик Мурлыкин">
+                <h2>Привет! Я — <span>Мурлыкин</span> 😸</h2>
+                <p class="subtitle">Составитель словаря прикольных кошачьих слов. Загляни, узнай, что значит «измяутительно» — и добавь своё слово!</p>
+            </div>
+        </section>
+
+        <section id="dict" class="section">
+            <div class="container">
+                <h2>📖 Кошачий словарь</h2>
+                <ul id="dict-list" class="dict-list">
+                    <li class="dict-item">
+                        <span class="word">Мяу</span> — универсальное кошачье слово. Значит «привет», «дай поесть» и «подвинься» одновременно.
+                    </li>
+                    <li class="dict-item">
+                        <span class="word">Измяутительно</span> — очень-очень хорошо. Когда всё так классно, что хочется помурчать.
+                    </li>
+                    <li class="dict-item">
+                        <span class="word">Мявкалка</span> — милое устройство, которое издаёт «мяу» по нажатию. Работает бесплатно, только от ласки.
+                    </li>
+                    <li class="dict-item">
+                        <span class="word">Мурпелка</span> — место на коленях, где кот любит дремать. Обозначено невидимой табличкой «занято».
+                    </li>
+                    <li class="dict-item">
+                        <span class="word">Царапулька</span> — предмет или человек, который случайно получает царапину во время игры. Потерпевшему — корм в подарок.
+                    </li>
+                    <li class="dict-item">
+                        <span class="word">Котограф</span> — человек, который умеет фотографировать котов в самых смешных позах.
+                    </li>
+                    <li class="dict-item">
+                        <span class="word">Мурчак</span> — счастливый и расслабленный кот, который громко мурчит от удовольствия.
+                    </li>
+                    <li class="dict-item">
+                        <span class="word">Коробкопад</span> — внезапное исчезновение кота после появления пустой коробки. Кот не найден, коробка занята.
+                    </li>
+                </ul>
+                <p class="hint" id="dict-hint">✍️ Придумай своё слово — добавь его через форму ниже!</p>
+            </div>
+        </section>
+
+        <section id="add" class="section">
+            <div class="container">
+                <h2>➕ Добавить своё слово</h2>
+                <form id="word-form" class="word-form" autocomplete="off">
+                    <label for="word-input">Слово</label>
+                    <input type="text" id="word-input" placeholder="Например: Мявколепие" maxlength="30" required>
+
+                    <label for="meaning-input">Что оно значит</label>
+                    <textarea id="meaning-input" placeholder="Например: волшебное умение кота оказываться в нужной коробке" maxlength="200" rows="3" required></textarea>
+
+                    <button type="submit" class="btn-submit">Добавить в словарь</button>
+                </form>
+                <p id="form-msg" class="form-msg"></p>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2>О котике</h2>
+                <p>Я собираю смешные слова, которые придумывают про котов. Добавь своё слово в форму — оно появится в словарике на твоём устройстве. Чтобы слово увидели все, нужен сайт с базой данных — об этом рассказал мой помощник.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2026 Дневник Мурлыкина 🐾</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
